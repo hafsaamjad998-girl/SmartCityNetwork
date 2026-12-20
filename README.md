@@ -109,7 +109,4 @@ Add genuine screenshots captured from your own Eclipse Console after running eac
 ## Data File
 `data/city.txt` contains the location count, road count, location names and types, and the weighted road connections used by the application.
 
-## Notes
-- Do not upload the Eclipse `bin/` folder.
-- Keep `src/`, `data/`, `assets/`, `screenshots/`, `.project`, and `README.md` in the repository.
-- If a web version is developed, include its `web/` folder and put the deployed live URL at the very top of this README. This project ZIP does not include a web version.
+![City Graph](README_assets/city_graph.png)
